@@ -1,6 +1,6 @@
 # CP317D-Group-18-Airline-Flight-Reservation-System
 
-Basic flight reservation web app for a school project.
+A collaborative full-stack airline flight reservation system developed using React, Flask, and PostgreSQL. The project demonstrates web application development, relational database design, REST API integration, and team-based software engineering.
 
 ## Stack
 - Backend: Flask (Python)
